@@ -46,3 +46,7 @@ Choose: 2
 - Reading and writing files with `ifstream` and `ofstream`
 - Building a menu with `switch` and functions
 - Checking user input so the program does not crash
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
