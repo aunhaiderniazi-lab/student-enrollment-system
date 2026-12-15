@@ -4,6 +4,8 @@ A simple console program in C++ to enroll, list, search and remove students. Dat
 
 By **Aun Haider Niazi**, BS Information Engineering Technology, Foundation University Islamabad.
 
+![Enrolling a student](docs/screenshot.png)
+
 ## Features
 - Enroll a student (ID, name, course)
 - List all students
